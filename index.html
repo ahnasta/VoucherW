@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WiFi Voucher Pro - Internet Super Cepat ⚡</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: {
+50: '#f0f9ff',
+100: '#e0f2fe',
+200: '#bae6fd',
+300: '#7dd3fc',
+400: '#38bdf8',
+500: '#0ea5e9',
+600: '#0284c7',
+700: '#0369a1',
+800: '#075985',
+900: '#0c4a6e',
+},
+neon: {
+blue: '#00f3ff',
+pink: '#ff00ff',
+purple: '#bf00ff',
+green: '#00ff9d',
+},
+gradient: {
+start: '#667eea',
+middle: '#764ba2',
+end: '#f093fb',
+}
+},
+animation: {
+'gradient-x': 'gradient-x 15s ease infinite',
+'float': 'float 6s ease-in-out infinite',
+'pulse-neon': 'pulse-neon 2s ease-in-out infinite',
+'slide-in-left': 'slideInLeft 0.6s ease-out',
+'slide-in-right': 'slideInRight 0.6s ease-out',
+'fade-in-up': 'fadeInUp 0.8s ease-out',
+'wobble': 'wobble 1s ease-in-out',
+'heartbeat': 'heartbeat 1.5s ease-in-out infinite',
+'glow': 'glow 2s ease-in-out infinite',
+'spin-slow': 'spin 20s linear infinite',
+'bounce-neon': 'bounce-neon 2s infinite',
+},
+keyframes: {
+'gradient-x': {
+'0%, 100%': {
+'background-position': '0% 50%'
+},
+'50%': {
+'background-position': '100% 50%'
+},
+},
+'float': {
+'0%, 100%': { transform: 'translateY(0px)' },
+'50%': { transform: 'translateY(-20px)' },
+},
+'pulse-neon': {
+'0%, 100%': { boxShadow: '0 0 5px var(--tw-shadow-color)' },
+'50%': { boxShadow: '0 0 25px var(--tw-shadow-color)' },
+},
+'slideInLeft': {
+'0%': { opacity: '0', transform: 'translateX(-100px)' },
+'100%': { opacity: '1', transform: 'translateX(0)' },
+},
+'slideInRight': {
+'0%': { opacity: '0', transform: 'translateX(100px)' },
+'100%': { opacity: '1', transform: 'translateX(0)' },
+},
+'fadeInUp': {
+'0%': { opacity: '0', transform: 'translateY(30px)' },
+'100%': { opacity: '1', transform: 'translateY(0)' },
+},
+'wobble': {
+'0%': { transform: 'translateX(0%)' },
+'15%': { transform: 'translateX(-5%) rotate(-1deg)' },
+'30%': { transform: 'translateX(4%) rotate(1deg)' },
+'45%': { transform: 'translateX(-3%) rotate(-1deg)' },
+'60%': { transform: 'translateX(2%) rotate(1deg)' },
+'75%': { transform: 'translateX(-1%) rotate(-1deg)' },
+'100%': { transform: 'translateX(0%)' },
+},
+'heartbeat': {
+'0%': { transform: 'scale(1)' },
+'14%': { transform: 'scale(1.1)' },
+'28%': { transform: 'scale(1)' },
+'42%': { transform: 'scale(1.1)' },
+'70%': { transform: 'scale(1)' },
+},
+'glow': {
+'0%, 100%': { textShadow: '0 0 10px rgba(14, 165, 233, 0.5)' },
+'50%': { textShadow: '0 0 25px rgba(14, 165, 233, 0.8), 0 0 35px rgba(14, 165, 233, 0.6)' },
+},
+'bounce-neon': {
+'0%, 100%': { transform: 'translateY(0)', boxShadow: '0 0 10px var(--tw-shadow-color)' },
+'50%': { transform: 'translateY(-15px)', boxShadow: '0 0 30px var(--tw-shadow-color)' },
+}
+},
+backgroundImage: {
+'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+'gradient-conic': 'conic-gradient(from 0deg at 50% 50%, var(--tw-gradient-stops))',
+}
+}
+}
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700&display=swap');
+* {
+font-family: 'Poppins', sans-serif;
+}
+.orbitron {
+font-family: 'Orbitron', sans-serif;
+}
+.glassmorphism {
+background: rgba(255, 255, 255, 0.1);
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.neon-glow {
+text-shadow: 0 0 10px rgba(14, 165, 233, 0.7),
+0 0 20px rgba(14, 165, 233, 0.5),
+0 0 30px rgba(14, 165, 233, 0.3);
+animation: glow 2s ease-in-out infinite;
+}
+.card-3d {
+transform-style: preserve-3d;
+transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.card-3d:hover {
+transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+.particle {
+position: absolute;
+border-radius: 50%;
+background: linear-gradient(135deg, #667eea, #764ba2);
+animation: float 3s ease-in-out infinite;
+opacity: 0.6;
+}
+.btn-gradient {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+background-size: 200% 200%;
+animation: gradient-x 3s ease infinite;
+position: relative;
+overflow: hidden;
+}
+.btn-gradient::before {
+content: '';
+position: absolute;
+top: -50%;
+left: -50%;
+width: 200%;
+height: 200%;
+background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0) 70%);
+transform: scale(0);
+transition: transform 0.5s ease;
+z-index: 1;
+}
+.btn-gradient:hover::before {
+transform: scale(1);
+}
+.btn-gradient span {
+position: relative;
+z-index: 2;
+}
+.price-tag {
+position: relative;
+display: inline-block;
+}
+.price-tag::before {
+content: '';
+position: absolute;
+top: -5px;
+left: -5px;
+right: -5px;
+bottom: -5px;
+background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+background-size: 200% 200%;
+animation: gradient-x 2s ease infinite;
+z-index: -1;
+border-radius: 12px;
+filter: blur(8px);
+opacity: 0.7;
+}
+.feature-icon {
+position: relative;
+display: inline-block;
+}
+.feature-icon::after {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 100%;
+height: 100%;
+background: currentColor;
+border-radius: 50%;
+opacity: 0.2;
+animation: pulse-neon 2s infinite;
+}
+.typing-cursor {
+display: inline-block;
+width: 3px;
+background-color: #0ea5e9;
+margin-left: 2px;
+animation: blink 1s infinite;
+}
+@keyframes blink {
+0%, 100% { opacity: 1; }
+50% { opacity: 0; }
+}
+.ripple {
+position: relative;
+overflow: hidden;
+}
+.ripple::after {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+width: 0;
+height: 0;
+border-radius: 50%;
+background: rgba(255, 255, 255, 0.5);
+transform: translate(-50%, -50%);
+transition: width 0.6s, height 0.6s;
+}
+.ripple:hover::after {
+width: 300px;
+height: 300px;
+}
+.badge-neon {
+position: relative;
+display: inline-block;
+padding: 4px 12px;
+border-radius: 20px;
+font-size: 0.75rem;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+.badge-neon::before {
+content: '';
+position: absolute;
+top: 0;
+left: 0;
+right: 0;
+bottom: 0;
+background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+background-size: 200% 200%;
+animation: gradient-x 2s ease infinite;
+border-radius: 20px;
+filter: blur(2px);
+z-index: -1;
+}
+.badge-neon::after {
+content: '';
+position: absolute;
+top: -2px;
+left: -2px;
+right: -2px;
+bottom: -2px;
+background: linear-gradient(45deg, #ff00ff, #00ffff, #ff00ff);
+background-size: 200% 200%;
+animation: gradient-x 2s ease infinite;
+border-radius: 20px;
+z-index: -2;
+}
+.stars {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+pointer-events: none;
+z-index: -1;
+}
+.star {
+position: absolute;
+background-color: white;
+border-radius: 50%;
+animation: twinkle var(--duration, 3s) ease-in-out infinite var(--delay, 0s);
+}
+@keyframes twinkle {
+0%, 100% { opacity: 0.2; transform: scale(0.5); }
+50% { opacity: 1; transform: scale(1); }
+}
+.shimmer {
+position: relative;
+overflow: hidden;
+}
+.shimmer::before {
+content: '';
+position: absolute;
+top: 0;
+left: -100%;
+width: 100%;
+height: 100%;
+background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer {
+100% { left: 100%; }
+}
+.hvr-grow {
+display: inline-block;
+vertical-align: middle;
+transform: translateZ(0);
+transition: transform 0.3s ease-out;
+}
+.hvr-grow:hover,
+.hvr-grow:focus,
+.hvr-grow:active {
+transform: scale(1.1);
+}
+.floating {
+animation: float 6s ease-in-out infinite;
+}
+.floating-delay-1 {
+animation-delay: -2s;
+}
+.floating-delay-2 {
+animation-delay: -4s;
+}
+.confetti {
+position: fixed;
+width: 10px;
+height: 20px;
+background: linear-gradient(135deg, #ff00ff, #00ffff, #ff9d00);
+opacity: 0.8;
+}
+@keyframes confetti-fall {
+0% {
+transform: translateY(-100px) rotate(0deg);
+opacity: 1;
+}
+100% {
+transform: translateY(100vh) rotate(720deg);
+opacity: 0;
+}
+}
+.pulse-ring {
+position: relative;
+}
+.pulse-ring::before {
+content: '';
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 100%;
+height: 100%;
+border-radius: 50%;
+background: rgba(14, 165, 233, 0.3);
+animation: pulse-ring 2s infinite;
+}
+@keyframes pulse-ring {
+0% {
+transform: translate(-50%, -50%) scale(0.8);
+opacity: 1;
+}
+100% {
+transform: translate(-50%, -50%) scale(2);
+opacity: 0;
+}
+}
+.morph-bg {
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(102, 126, 234, 0.1) 0%, transparent 50%);
+pointer-events: none;
+z-index: -1;
+transition: background 0.1s ease;
+}
+</style>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-blue-900 min-h-screen overflow-x-hidden">
+<!-- Morphing Background -->
+<div class="morph-bg" id="morphBg"></div>
+<!-- Stars Background -->
+<div class="stars" id="stars"></div>
+<!-- Navigation -->
+<nav class="bg-black/50 backdrop-blur-lg border-b border-white/10 sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between h-20 items-center">
+<div class="flex items-center space-x-2">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+<i class="fas fa-wifi text-white text-2xl neon-glow"></i>
+</div>
+<span class="text-2xl font-bold text-white orbitron">
+<span class="text-blue-400">WiFi</span>
+<span class="text-purple-400">Voucher</span>
+<span class="text-pink-400">PRO</span>
+</span>
+</div>
+<div class="hidden md:flex items-center space-x-1">
+<a href="#home" class="px-4 py-2 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">🏠 Beranda</a>
+<a href="#pricing" class="px-4 py-2 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">💰 Harga</a>
+<a href="#how-to" class="px-4 py-2 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">📚 Cara Pakai</a>
+<a href="#contact" class="px-4 py-2 text-white/80 hover:text-white hover:bg-white/10 rounded-lg transition font-medium">📞 Kontak</a>
+</div>
+<button class="md:hidden text-white/80 hover:text-white">
+<i class="fas fa-bars text-2xl"></i>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section id="home" class="py-24 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="text-center">
+<div class="inline-block mb-6">
+<span class="badge-neon bg-gradient-to-r from-pink-500 to-purple-500 text-white px-4 py-1 rounded-full text-sm font-bold">
+⚡ LANCAR JAYA ⚡
+</span>
+</div>
+<h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight animate-fade-in-up">
+<span class="block">Internet Super</span>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500">
+Kencang & Stabil
+</span>
+</h1>
+<p class="text-xl md:text-2xl text-white/90 mb-12 max-w-3xl mx-auto animate-fade-in-up animation-delay-200">
+<i class="fas fa-bolt text-yellow-400 mr-2"></i>
+Voucher WiFi instan dengan kecepatan <span class="font-bold text-blue-300">100+ Mbps</span>
+<br>
+<i class="fas fa-shield-alt text-green-400 mr-2"></i>
+Koneksi aman 24/7 dengan garansi uptime <span class="font-bold text-green-300">99.9%</span>
+</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4 mb-16 animate-fade-in-up animation-delay-300">
+<button onclick="scrollToSection('pricing')" class="btn-gradient text-white px-8 py-4 rounded-xl font-bold text-lg shadow-2xl hover:shadow-blue-500/50 transition transform hover:scale-105 ripple">
+<span>🚀 Lihat Paket</span>
+</button>
+<button onclick="scrollToSection('form')" class="bg-white/10 backdrop-blur-sm text-white px-8 py-4 rounded-xl font-bold text-lg border-2 border-white/20 hover:border-white/40 hover:bg-white/20 transition transform hover:scale-105">
+<span>💳 Beli Sekarang</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+<div class="glassmorphism rounded-2xl p-6 text-center hover:bg-white/5 transition">
+<div class="w-16 h-16 mx-auto mb-4 feature-icon" style="color: #38bdf8;">
+<i class="fas fa-bolt text-3xl text-blue-400"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">⚡ Instan</h3>
+<p class="text-white/70 text-sm">Aktif dalam 1 menit</p>
+</div>
+<div class="glassmorphism rounded-2xl p-6 text-center hover:bg-white/5 transition">
+<div class="w-16 h-16 mx-auto mb-4 feature-icon" style="color: #8b5cf6;">
+<i class="fas fa-shield-alt text-3xl text-purple-400"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">🔒 Aman</h3>
+<p class="text-white/70 text-sm">Enkripsi end-to-end</p>
+</div>
+<div class="glassmorphism rounded-2xl p-6 text-center hover:bg-white/5 transition">
+<div class="w-16 h-16 mx-auto mb-4 feature-icon" style="color: #f43f5e;">
+<i class="fas fa-headphones text-3xl text-pink-400"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">🎧 Support</h3>
+<p class="text-white/70 text-sm">24/7 Live Chat</p>
+</div>
+<div class="glassmorphism rounded-2xl p-6 text-center hover:bg-white/5 transition">
+<div class="w-16 h-16 mx-auto mb-4 feature-icon" style="color: #10b981;">
+<i class="fas fa-trophy text-3xl text-green-400"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">🏆 Terbaik</h3>
+<p class="text-white/70 text-sm">Rating 4.9/5.0</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Elements -->
+<div class="absolute top-20 left-10 floating floating-delay-1">
+<div class="w-24 h-24 rounded-full bg-gradient-to-br from-blue-500 to-cyan-500 opacity-20 blur-2xl"></div>
+</div>
+<div class="absolute bottom-20 right-10 floating floating-delay-2">
+<div class="w-32 h-32 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 opacity-20 blur-2xl"></div>
+</div>
+<div class="absolute top-1/2 left-1/4 floating">
+<div class="w-20 h-20 rounded-full bg-gradient-to-br from-yellow-500 to-orange-500 opacity-15 blur-xl"></div>
+</div>
+</section>
+<!-- Stats Counter -->
+<section class="py-12 bg-black/30 backdrop-blur-sm border-y border-white/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="animate-count-up">
+<div class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400" id="usersCount">0</div>
+<p class="text-white/70 mt-2">Pengguna Aktif</p>
+</div>
+<div class="animate-count-up">
+<div class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-pink-400" id="vouchersCount">0</div>
+<p class="text-white/70 mt-2">Voucher Terjual</p>
+</div>
+<div class="animate-count-up">
+<div class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-orange-400" id="speedCount">0</div>
+<p class="text-white/70 mt-2">Mbps Kecepatan</p>
+</div>
+<div class="animate-count-up">
+<div class="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-emerald-400" id="uptimeCount">0</div>
+<p class="text-white/70 mt-2">Uptime %</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section id="pricing" class="py-24 px-4 sm:px-6 lg:px-8 relative">
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+<span class="text-blue-400">Paket</span>
+<span class="text-purple-400">Harga</span>
+<span class="text-pink-400">Premium</span>
+</h2>
+<p class="text-xl text-white/80 max-w-3xl mx-auto">
+Pilih paket yang sesuai dengan kebutuhan Anda. Semua paket unlimited tanpa FUP!
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<!-- Basic Package -->
+<div class="card-3d bg-gradient-to-br from-blue-900/50 to-blue-800/30 border border-blue-500/30 rounded-2xl p-8 relative overflow-hidden group hover:border-blue-500/60 transition-all">
+<div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="text-center mb-6">
+<div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-blue-500 to-cyan-500 flex items-center justify-center">
+<i class="fas fa-rocket text-white text-3xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2">🚀 BASIC</h3>
+<p class="text-blue-300">Perfect untuk browsing</p>
+</div>
+<div class="text-center mb-8">
+<div class="price-tag">
+<span class="text-5xl font-bold text-white">Rp 15K</span>
+</div>
+<p class="text-blue-300 mt-2">/ 1 Jam Akses</p>
+</div>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Kecepatan 10-20 Mbps</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>1 Perangkat</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Akses 1 Jam</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Support Basic</span>
+</li>
+</ul>
+<button onclick="selectPackage('BASIC', 15000, '1 Jam', '20 Mbps')" class="w-full bg-gradient-to-r from-blue-500 to-cyan-500 text-white py-4 rounded-xl font-bold hover:from-blue-600 hover:to-cyan-600 transition transform hover:scale-105 shadow-lg hover:shadow-blue-500/50">
+Pilih Paket
+</button>
+</div>
+</div>
+<!-- Standard Package - POPULAR -->
+<div class="card-3d bg-gradient-to-br from-purple-900/50 to-purple-800/30 border-2 border-purple-400 rounded-2xl p-8 relative overflow-hidden group scale-105 hover:scale-110 transition-all duration-300">
+<div class="absolute top-0 right-0 bg-gradient-to-l from-yellow-400 to-yellow-500 text-xs font-bold px-4 py-2 rounded-bl-lg shadow-lg z-10">
+<i class="fas fa-fire mr-1"></i> POPULAR
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-pink-500/20 animate-pulse-slow"></div>
+<div class="relative z-10">
+<div class="text-center mb-6">
+<div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center">
+<i class="fas fa-star text-white text-3xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2">⭐ STANDARD</h3>
+<p class="text-purple-300">Best value untuk semua</p>
+</div>
+<div class="text-center mb-8">
+<div class="price-tag">
+<span class="text-5xl font-bold text-white">Rp 35K</span>
+</div>
+<p class="text-purple-300 mt-2">/ 3 Jam Akses</p>
+</div>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Kecepatan 30-50 Mbps</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>3 Perangkat</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Akses 3 Jam</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Prioritas Support</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>No Buffering Guarantee</span>
+</li>
+</ul>
+<button onclick="selectPackage('STANDARD', 35000, '3 Jam', '50 Mbps')" class="w-full bg-gradient-to-r from-purple-500 to-pink-500 text-white py-4 rounded-xl font-bold hover:from-purple-600 hover:to-pink-600 transition transform hover:scale-105 shadow-2xl hover:shadow-purple-500/50 pulse-neon" style="--tw-shadow-color: #a78bfa;">
+Pilih Paket
+</button>
+</div>
+</div>
+<!-- Premium Package -->
+<div class="card-3d bg-gradient-to-br from-pink-900/50 to-pink-800/30 border border-pink-500/30 rounded-2xl p-8 relative overflow-hidden group hover:border-pink-500/60 transition-all">
+<div class="absolute inset-0 bg-gradient-to-r from-pink-500/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative z-10">
+<div class="text-center mb-6">
+<div class="w-20 h-20 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-pink-500 to-rose-500 flex items-center justify-center">
+<i class="fas fa-crown text-white text-3xl"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-2">👑 PREMIUM</h3>
+<p class="text-pink-300">Ultimate experience</p>
+</div>
+<div class="text-center mb-8">
+<div class="price-tag">
+<span class="text-5xl font-bold text-white">Rp 60K</span>
+</div>
+<p class="text-pink-300 mt-2">/ 6 Jam Akses</p>
+</div>
+<ul class="space-y-4 mb-8">
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Kecepatan 50-100+ Mbps</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Unlimited Perangkat</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Akses 6 Jam</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>24/7 VIP Support</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>99.9% Uptime Guarantee</span>
+</li>
+<li class="flex items-center text-white/90">
+<i class="fas fa-check-circle text-green-400 mr-3 text-lg"></i>
+<span>Priority Bandwidth</span>
+</li>
+</ul>
+<button onclick="selectPackage('PREMIUM', 60000, '6 Jam', '100+ Mbps')" class="w-full bg-gradient-to-r from-pink-500 to-rose-500 text-white py-4 rounded-xl font-bold hover:from-pink-600 hover:to-rose-600 transition transform hover:scale-105 shadow-lg hover:shadow-pink-500/50">
+Pilih Paket
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Form Section -->
+<section id="form" class="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-900 via-purple-900/30 to-blue-900/30">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+<i class="fas fa-edit mr-3 text-blue-400"></i>
+Form Pemesanan
+</h2>
+<p class="text-xl text-white/80 max-w-2xl mx-auto">
+Isi form di bawah ini untuk memesan voucher WiFi. Proses instan!
+</p>
+</div>
+<div class="glassmorphism rounded-3xl p-8 border border-white/10">
+<form id="voucherForm" class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="group">
+<label class="block text-sm font-medium text-white/90 mb-2">
+<i class="fas fa-user mr-2"></i>Nama Lengkap <span class="text-red-400">*</span>
+</label>
+<input type="text" id="name" required
+class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition placeholder-white/40 group-hover:border-white/30"
+placeholder="Masukkan nama lengkap Anda">
+</div>
+<div class="group">
+<label class="block text-sm font-medium text-white/90 mb-2">
+<i class="fas fa-envelope mr-2"></i>Email <span class="text-red-400">*</span>
+</label>
+<input type="email" id="email" required
+class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-purple-500 focus:border-transparent transition placeholder-white/40 group-hover:border-white/30"
+placeholder="Masukkan email Anda">
+</div>
+<div class="group">
+<label class="block text-sm font-medium text-white/90 mb-2">
+<i class="fab fa-whatsapp mr-2"></i>Nomor WhatsApp <span class="text-red-400">*</span>
+</label>
+<input type="tel" id="phone" required
+class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-pink-500 focus:border-transparent transition placeholder-white/40 group-hover:border-white/30"
+placeholder="081234567890">
+</div>
+<div class="group">
+<label class="block text-sm font-medium text-white/90 mb-2">
+<i class="fas fa-box mr-2"></i>Paket yang Dipilih <span class="text-red-400">*</span>
+</label>
+<select id="package" required
+class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition placeholder-white/40 group-hover:border-white/30 appearance-none">
+<option value="" disabled selected>Pilih Paket</option>
+<option value="basic">🚀 BASIC - Rp 15.000 (1 Jam)</option>
+<option value="standard">⭐ STANDARD - Rp 35.000 (3 Jam)</option>
+<option value="premium">👑 PREMIUM - Rp 60.000 (6 Jam)</option>
+</select>
+</div>
+</div>
+<div class="group">
+<label class="block text-sm font-medium text-white/90 mb-2">
+<i class="fas fa-sticky-note mr-2"></i>Catatan Tambahan (Opsional)
+</label>
+<textarea id="notes" rows="3"
+class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-green-500 focus:border-transparent transition placeholder-white/40 group-hover:border-white/30 resize-none"
+placeholder="Tulis catatan atau permintaan khusus Anda di sini..."></textarea>
+</div>
+<div class="flex items-start space-x-3">
+<input type="checkbox" id="terms" required
+class="h-5 w-5 text-blue-500 focus:ring-blue-500 border-white/20 rounded mt-1">
+<label for="terms" class="block text-sm text-white/90">
+Saya setuju dengan <a href="#" class="text-blue-400 hover:text-blue-300 underline">Syarat dan Ketentuan</a>
+serta <a href="#" class="text-purple-400 hover:text-purple-300 underline">Kebijakan Privasi</a>
+</label>
+</div>
+<button type="submit" id="submitBtn"
+class="w-full btn-gradient text-white py-5 rounded-xl font-bold text-lg hover:opacity-90 transition transform hover:scale-105 shadow-2xl hover:shadow-blue-500/50 ripple">
+<span id="buttonText">
+<i class="fas fa-shopping-cart mr-2"></i>
+Pesan Voucher Sekarang - INSTAN!
+</span>
+</button>
+</form>
+<div id="loading" class="hidden text-center py-12">
+<div class="relative inline-block">
+<div class="w-20 h-20 border-4 border-blue-500/30 border-t-blue-500 rounded-full animate-spin"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-12 h-12 border-4 border-purple-500/30 border-t-purple-500 rounded-full animate-spin" style="animation-duration: 1s;"></div>
+</div>
+</div>
+<p class="mt-6 text-white/90 text-lg font-medium">Memproses pesanan Anda...</p>
+<p class="text-white/60 text-sm mt-2">Mohon tunggu sebentar, voucher akan segera dikirim</p>
+</div>
+<div id="successMessage" class="hidden bg-gradient-to-r from-green-500/20 to-emerald-500/20 border-l-4 border-green-500 p-6 rounded-r-xl mt-6">
+<div class="flex items-start">
+<div class="w-12 h-12 rounded-full bg-green-500/20 flex items-center justify-center mr-4">
+<i class="fas fa-check-circle text-green-400 text-2xl"></i>
+</div>
+<div>
+<p class="font-bold text-white text-lg">🎉 Pesanan Berhasil!</p>
+<p class="text-green-200 mt-2" id="successText">Voucher Anda sedang diproses. Silakan cek email atau WhatsApp untuk detail voucher.</p>
+</div>
+</div>
+</div>
+<div id="errorMessage" class="hidden bg-gradient-to-r from-red-500/20 to-rose-500/20 border-l-4 border-red-500 p-6 rounded-r-xl mt-6">
+<div class="flex items-start">
+<div class="w-12 h-12 rounded-full bg-red-500/20 flex items-center justify-center mr-4">
+<i class="fas fa-exclamation-triangle text-red-400 text-2xl"></i>
+</div>
+<div>
+<p class="font-bold text-white text-lg">⚠️ Terjadi Kesalahan</p>
+<p class="text-red-200 mt-2" id="errorText">Mohon coba lagi beberapa saat kemudian.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- How To Use Section -->
+<section id="how-to" class="py-24 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+<i class="fas fa-book mr-3 text-purple-400"></i>
+Cara Menggunakan
+</h2>
+<p class="text-xl text-white/80 max-w-3xl mx-auto">
+Ikuti 4 langkah sederhana ini untuk mulai menggunakan voucher WiFi Anda
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="glassmorphism rounded-2xl p-8 text-center border-l-4 border-blue-500 hover:border-l-8 transition-all group">
+<div class="w-16 h-16 bg-blue-500/20 rounded-full flex items-center justify-center mx-auto mb-6 text-blue-400 text-2xl font-bold border-2 border-blue-500/30 group-hover:scale-110 transition">
+1
+</div>
+<div class="w-24 h-24 mx-auto mb-6">
+<lottie-player src="https://assets1.lottiefiles.com/packages/lf20_hdiNFs9cz0.json" background="transparent" speed="1" style="width: 100%; height: 100%;" loop autoplay></lottie-player>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Pesan Voucher</h3>
+<p class="text-white/70">Pilih paket dan isi form pemesanan dengan lengkap</p>
+</div>
+<div class="glassmorphism rounded-2xl p-8 text-center border-l-4 border-purple-500 hover:border-l-8 transition-all group">
+<div class="w-16 h-16 bg-purple-500/20 rounded-full flex items-center justify-center mx-auto mb-6 text-purple-400 text-2xl font-bold border-2 border-purple-500/30 group-hover:scale-110 transition">
+2
+</div>
+<div class="w-24 h-24 mx-auto mb-6">
+<lottie-player src="https://assets9.lottiefiles.com/packages/lf20_k3hf8t2f.json" background="transparent" speed="1" style="width: 100%; height: 100%;" loop autoplay></lottie-player>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Bayar</h3>
+<p class="text-white/70">Lakukan pembayaran melalui transfer bank atau e-wallet</p>
+</div>
+<div class="glassmorphism rounded-2xl p-8 text-center border-l-4 border-pink-500 hover:border-l-8 transition-all group">
+<div class="w-16 h-16 bg-pink-500/20 rounded-full flex items-center justify-center mx-auto mb-6 text-pink-400 text-2xl font-bold border-2 border-pink-500/30 group-hover:scale-110 transition">
+3
+</div>
+<div class="w-24 h-24 mx-auto mb-6">
+<lottie-player src="https://assets6.lottiefiles.com/packages/lf20_hxw4qzqs.json" background="transparent" speed="1" style="width: 100%; height: 100%;" loop autoplay></lottie-player>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Terima Voucher</h3>
+<p class="text-white/70">Voucher akan dikirim via email atau WhatsApp dalam 1 menit</p>
+</div>
+<div class="glassmorphism rounded-2xl p-8 text-center border-l-4 border-green-500 hover:border-l-8 transition-all group">
+<div class="w-16 h-16 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6 text-green-400 text-2xl font-bold border-2 border-green-500/30 group-hover:scale-110 transition">
+4
+</div>
+<div class="w-24 h-24 mx-auto mb-6">
+<lottie-player src="https://assets2.lottiefiles.com/packages/lf20_ngylnrhc.json" background="transparent" speed="1" style="width: 100%; height: 100%;" loop autoplay></lottie-player>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Nikmati Internet</h3>
+<p class="text-white/70">Masukkan kode voucher dan mulai browsing tanpa batas!</p>
+</div>
+</div>
+<div class="mt-20 max-w-4xl mx-auto glassmorphism rounded-3xl p-12 text-center border border-white/10">
+<div class="w-24 h-24 mx-auto mb-6">
+<lottie-player src="https://assets4.lottiefiles.com/packages/lf20_jcikwtux.json" background="transparent" speed="1" style="width: 100%; height: 100%;" loop autoplay></lottie-player>
+</div>
+<h3 class="text-3xl font-bold text-white mb-4">Butuh Bantuan?</h3>
+<p class="text-xl text-white/80 mb-8">Tim support kami siap membantu 24/7</p>
+<button onclick="scrollToSection('contact')" class="btn-gradient text-white px-10 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition transform hover:scale-105">
+<i class="fas fa-headset mr-2"></i>Hubungi Support
+</button>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-900 via-blue-900/20 to-purple-900/20">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+<i class="fas fa-star mr-3 text-yellow-400"></i>
+Testimoni Pelanggan
+</h2>
+<p class="text-xl text-white/80 max-w-3xl mx-auto">
+Lihat apa kata pelanggan kami tentang layanan WiFi Voucher Pro
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glassmorphism rounded-2xl p-8 border border-white/10 hover:border-white/30 transition">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-yellow-500 to-orange-500 flex items-center justify-center text-white font-bold text-lg mr-4">
+AJ
+</div>
+<div>
+<h4 class="font-bold text-white">Ahmad Junaedi</h4>
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+</div>
+<p class="text-white/80 italic">"Koneksi super cepat! Saya bisa streaming 4K tanpa buffering. Sangat recommended untuk WFH!"</p>
+</div>
+<div class="glassmorphism rounded-2xl p-8 border border-white/10 hover:border-white/30 transition">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white font-bold text-lg mr-4">
+SN
+</div>
+<div>
+<h4 class="font-bold text-white">Siti Nurhaliza</h4>
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star-half-alt"></i>
+</div>
+</div>
+</div>
+<p class="text-white/80 italic">"Proses pemesanan sangat mudah dan cepat. Voucher langsung aktif dalam 1 menit. Terima kasih!"</p>
+</div>
+<div class="glassmorphism rounded-2xl p-8 border border-white/10 hover:border-white/30 transition">
+<div class="flex items-center mb-4">
+<div class="w-12 h-12 rounded-full bg-gradient-to-br from-green-500 to-emerald-500 flex items-center justify-center text-white font-bold text-lg mr-4">
+BR
+</div>
+<div>
+<h4 class="font-bold text-white">Budi Raharjo</h4>
+<div class="flex text-yellow-400">
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+<i class="fas fa-star"></i>
+</div>
+</div>
+</div>
+<p class="text-white/80 italic">"Support 24/7 sangat membantu! Ketika ada masalah, langsung ditangani dengan cepat. Top markotop!"</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact" class="py-24 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+<i class="fas fa-phone-alt mr-3 text-pink-400"></i>
+Kontak Kami
+</h2>
+<p class="text-xl text-white/80 max-w-3xl mx-auto">
+Hubungi kami untuk informasi lebih lanjut atau bantuan teknis
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+<div class="glassmorphism rounded-2xl p-10 text-center hover:bg-white/5 transition group">
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-blue-500/20 flex items-center justify-center text-blue-400 text-4xl group-hover:scale-110 transition">
+<i class="fas fa-map-marker-alt"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-4">Alamat</h3>
+<p class="text-white/70">
+Jl. Internet Super Cepat No. 123<br>
+Cyber City, Digital Land 12345<br>
+Indonesia
+</p>
+</div>
+<div class="glassmorphism rounded-2xl p-10 text-center hover:bg-white/5 transition group">
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-purple-500/20 flex items-center justify-center text-purple-400 text-4xl group-hover:scale-110 transition">
+<i class="fas fa-headphones"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-4">Support 24/7</h3>
+<p class="text-white/70 mb-4">
+<i class="fab fa-whatsapp text-green-400 mr-2"></i>+62 812-3456-7890<br>
+<i class="fas fa-phone text-blue-400 mr-2"></i>+62 857-1234-5678
+</p>
+<div class="flex justify-center space-x-4 mt-4">
+<a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white/80 hover:bg-blue-500 hover:text-white transition">
+<i class="fab fa-whatsapp"></i>
+</a>
+<a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white/80 hover:bg-blue-600 hover:text-white transition">
+<i class="fab fa-telegram"></i>
+</a>
+<a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white/80 hover:bg-purple-600 hover:text-white transition">
+<i class="fas fa-comments"></i>
+</a>
+</div>
+</div>
+<div class="glassmorphism rounded-2xl p-10 text-center hover:bg-white/5 transition group">
+<div class="w-20 h-20 mx-auto mb-6 rounded-2xl bg-pink-500/20 flex items-center justify-center text-pink-400 text-4xl group-hover:scale-110 transition">
+<i class="fas fa-envelope"></i>
+</div>
+<h3 class="text-2xl font-bold text-white mb-4">Email</h3>
+<p class="text-white/70 mb-4">
+support@wifivoucherpro.com<br>
+info@wifivoucherpro.com
+</p>
+<a href="mailto:support@wifivoucherpro.com" class="inline-block mt-4 px-6 py-2 bg-gradient-to-r from-blue-500 to-purple-500 text-white rounded-lg font-medium hover:opacity-90 transition">
+<i class="fas fa-paper-plane mr-2"></i>Kirim Email
+</a>
+</div>
+</div>
+<div class="mt-20 max-w-4xl mx-auto glassmorphism rounded-3xl p-10 border border-white/10">
+<h3 class="text-3xl font-bold text-center text-white mb-8">
+<i class="fas fa-comment-dots mr-3"></i>Kirim Pesan Langsung
+</h3>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<input type="text" placeholder="Nama Anda"
+class="px-6 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-blue-500 placeholder-white/40">
+<input type="email" placeholder="Email Anda"
+class="px-6 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-purple-500 placeholder-white/40">
+</div>
+<textarea placeholder="Pesan Anda" rows="5"
+class="w-full px-6 py-4 rounded-xl bg-white/5 border border-white/10 text-white focus:ring-2 focus:ring-pink-500 placeholder-white/40 resize-none"></textarea>
+<button type="submit" class="w-full btn-gradient text-white py-4 rounded-xl font-bold text-lg hover:opacity-90 transition transform hover:scale-105">
+<i class="fas fa-paper-plane mr-2"></i>Kirim Pesan
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black/80 backdrop-blur-sm border-t border-white/10 py-16 px-4 sm:px-6 lg:px-8">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+<div>
+<div class="flex items-center space-x-3 mb-6">
+<div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-600 flex items-center justify-center">
+<i class="fas fa-wifi text-white text-3xl neon-glow"></i>
+</div>
+<span class="text-3xl font-bold text-white orbitron">
+<span class="text-blue-400">WiFi</span>
+<span class="text-purple-400">Voucher</span>
+<span class="text-pink-400">PRO</span>
+</span>
+</div>
+<p class="text-white/70 mb-6">
+Menyediakan layanan voucher WiFi terbaik dengan koneksi super cepat dan stabil 24/7.
+</p>
+<div class="flex space-x-4">
+<a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-blue-500 hover:text-white transition transform hover:scale-110">
+<i class="fab fa-facebook-f"></i>
+</a>
+<a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-sky-500 hover:text-white transition transform hover:scale-110">
+<i class="fab fa-twitter"></i>
+</a>
+<a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-pink-500 hover:text-white transition transform hover:scale-110">
+<i class="fab fa-instagram"></i>
+</a>
+<a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-white/70 hover:bg-green-500 hover:text-white transition transform hover:scale-110">
+<i class="fab fa-whatsapp"></i>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-6">Quick Links</h3>
+<ul class="space-y-3">
+<li><a href="#home" class="text-white/70 hover:text-white hover:pl-2 transition">🏠 Beranda</a></li>
+<li><a href="#pricing" class="text-white/70 hover:text-white hover:pl-2 transition">💰 Paket Harga</a></li>
+<li><a href="#how-to" class="text-white/70 hover:text-white hover:pl-2 transition">📚 Cara Pakai</a></li>
+<li><a href="#contact" class="text-white/70 hover:text-white hover:pl-2 transition">📞 Kontak</a></li>
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">📄 Syarat & Ketentuan</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-6">Layanan</h3>
+<ul class="space-y-3">
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">🚀 Voucher WiFi Instan</a></li>
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">🔒 Koneksi Aman</a></li>
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">🎯 Prioritas Bandwidth</a></li>
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">💬 Support 24/7</a></li>
+<li><a href="#" class="text-white/70 hover:text-white hover:pl-2 transition">📊 Monitoring Real-time</a></li>
+</ul>
+</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-6">Newsletter</h3>
+<p class="text-white/70 mb-6">
+Subscribe untuk mendapatkan promo eksklusif dan update terbaru
+</p>
+<div class="flex">
+<input type="email" placeholder="Email Anda"
+class="flex-1 px-4 py-3 rounded-l-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 placeholder-white/40">
+<button class="bg-gradient-to-r from-blue-500 to-purple-500 px-6 rounded-r-xl hover:opacity-90 transition">
+<i class="fas fa-paper-plane text-white"></i>
+</button>
+</div>
+<p class="text-xs text-white/50 mt-3">
+<i class="fas fa-lock mr-1"></i> Kami tidak akan pernah spam email Anda
+</p>
+</div>
+</div>
+<div class="border-t border-white/10 mt-12 pt-8 text-center text-white/50">
+<p class="mb-4">
+<i class="fas fa-shield-alt mr-2 text-green-400"></i>
+SSL Secure |
+<i class="fas fa-certificate mr-2 text-blue-400"></i>
+100% Guarantee |
+<i class="fas fa-medal mr-2 text-yellow-400"></i>
+Trusted by 10,000+ Users
+</p>
+<p>&copy; 2026 WiFiVoucherPRO. All rights reserved. Made with ❤️ for Indonesia</p>
+</div>
+</div>
+</footer>
+<!-- Voucher Preview Modal -->
+<div id="voucherModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+<div class="bg-gradient-to-br from-blue-900 to-purple-900 rounded-3xl max-w-md w-full p-10 relative border border-white/20 animate-scale-in">
+<button onclick="closeVoucherModal()" class="absolute top-4 right-4 text-white/70 hover:text-white transition transform hover:scale-125">
+<i class="fas fa-times text-2xl"></i>
+</button>
+<div class="text-center mb-8">
+<div class="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-blue-500 to-purple-500 flex items-center justify-center">
+<i class="fas fa-ticket-alt text-white text-5xl"></i>
+</div>
+<h3 class="text-3xl font-bold text-white neon-glow">Voucher WiFi Anda</h3>
+</div>
+<div class="bg-white/5 border border-white/10 rounded-2xl p-8 mb-8">
+<div class="space-y-6">
+<div>
+<p class="text-white/60 text-sm mb-2">KODE VOUCHER</p>
+<div class="bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-xl p-4 text-center">
+<p class="text-3xl font-bold tracking-widest text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-400" id="voucherCode">WIFI-XXXX-XXXX</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<p class="text-white/60 text-sm mb-2">PAKET</p>
+<p class="font-bold text-white text-lg" id="voucherPackage">-</p>
+</div>
+<div>
+<p class="text-white/60 text-sm mb-2">DURASI</p>
+<p class="font-bold text-white text-lg" id="voucherDuration">-</p>
+</div>
+<div>
+<p class="text-white/60 text-sm mb-2">KECEPATAN</p>
+<p class="font-bold text-white text-lg" id="voucherSpeed">-</p>
+</div>
+<div>
+<p class="text-white/60 text-sm mb-2">BERLAKU</p>
+<p class="font-bold text-white text-lg" id="voucherExpiry">-</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-blue-500/10 border-l-4 border-blue-500 p-4 rounded-r-xl mb-8">
+<p class="text-sm text-blue-200">
+<i class="fas fa-info-circle mr-2"></i>
+Gunakan kode voucher ini untuk mengakses WiFi. Kode berlaku satu kali dan tidak dapat dikembalikan.
+</p>
+</div>
+<button onclick="copyVoucher()" class="w-full bg-gradient-to-r from-blue-500 to-cyan-500 text-white py-4 rounded-xl font-bold hover:opacity-90 transition transform hover:scale-105 flex items-center justify-center space-x-3">
+<i class="fas fa-copy"></i>
+<span>Salin Kode Voucher</span>
+</button>
+</div>
+</div>
+<script>
+// Initialize stars background
+function createStars() {
+const starsContainer = document.getElementById('stars');
+const starCount = 200;
+for (let i = 0; i < starCount; i++) {
+const star = document.createElement('div');
+star.className = 'star';
+star.style.width = `${Math.random() * 3}px`;
+star.style.height = star.style.width;
+star.style.left = `${Math.random() * 100}%`;
+star.style.top = `${Math.random() * 100}%`;
+star.style.setProperty('--duration', `${Math.random() * 3 + 2}s`);
+star.style.setProperty('--delay', `${Math.random() * 5}s`);
+starsContainer.appendChild(star);
+}
+}
+// Morph background effect
+function setupMorphBg() {
+const morphBg = document.getElementById('morphBg');
+document.addEventListener('mousemove', (e) => {
+const x = (e.clientX / window.innerWidth) * 100;
+const y = (e.clientY / window.innerHeight) * 100;
+morphBg.style.setProperty('--x', `${x}%`);
+morphBg.style.setProperty('--y', `${y}%`);
+});
+}
+// Count up animation
+function animateCounters() {
+const counters = [
+{ id: 'usersCount', target: 15789, duration: 3000 },
+{ id: 'vouchersCount', target: 42567, duration: 3500 },
+{ id: 'speedCount', target: 100, duration: 2500 },
+{ id: 'uptimeCount', target: 99.9, duration: 4000 }
+];
+counters.forEach(counter => {
+const element = document.getElementById(counter.id);
+const target = counter.target;
+const duration = counter.duration;
+const start = parseFloat(element.textContent);
+const increment = target / (duration / 16);
+let current = start;
+if (element.dataset.animated === 'true') return;
+element.dataset.animated = 'true';
+const animate = () => {
+current += increment;
+if (current < target) {
+if (counter.id === 'uptimeCount') {
+element.textContent = current.toFixed(1);
+} else {
+element.textContent = Math.floor(current).toLocaleString();
+}
+requestAnimationFrame(animate);
+} else {
+if (counter.id === 'uptimeCount') {
+element.textContent = target.toFixed(1);
+} else {
+element.textContent = target.toLocaleString();
+}
+}
+};
+setTimeout(animate, 500);
+});
+}
+// Smooth scroll function
+function scrollToSection(sectionId) {
+const element = document.getElementById(sectionId);
+if (element) {
+element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+}
+// Package selection function
+function selectPackage(name, price, duration, speed) {
+document.getElementById('package').value = name.toLowerCase();
+scrollToSection('form');
+// Show notification
+showNotification(`🎯 Paket ${name} berhasil dipilih! Harga: Rp ${price.toLocaleString('id-ID')}`, 'success');
+}
+// Form submission
+document.getElementById('voucherForm').addEventListener('submit', async function(e) {
+e.preventDefault();
+// Show loading
+document.getElementById('loading').classList.remove('hidden');
+document.getElementById('submitBtn').disabled = true;
+document.getElementById('buttonText').innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Memproses...';
+// Get form data
+const formData = {
+name: document.getElementById('name').value,
+email: document.getElementById('email').value,
+phone: document.getElementById('phone').value,
+package: document.getElementById('package').value,
+notes: document.getElementById('notes').value,
+timestamp: new Date().toISOString()
+};
+try {
+// Simulate delay for demo
+await new Promise(resolve => setTimeout(resolve, 2000));
+// Send data to Google Apps Script - URL BARU
+const response = await fetch('https://script.google.com/macros/s/AKfycbyqhqPSeKqIRWiYNVGfwDvK4phZhIQ5A87K1jx3fXBU0ZK_C7MsaJhi_qQf0sq9hGcV/exec', {
+method: 'POST',
+mode: 'no-cors',
+headers: {
+'Content-Type': 'application/json',
+},
+body: JSON.stringify(formData)
+});
+// Hide loading
+document.getElementById('loading').classList.add('hidden');
+// Show success message
+document.getElementById('successMessage').classList.remove('hidden');
+document.getElementById('successText').textContent = `Terima kasih ${formData.name}! 🎉 Voucher WiFi Anda berhasil dibuat. Silakan cek email ${formData.email} atau WhatsApp ${formData.phone} untuk detail voucher.`;
+// Reset form
+this.reset();
+// Generate and show voucher preview
+setTimeout(() => {
+generateVoucherPreview(formData);
+}, 500);
+// Create confetti effect
+createConfetti();
+// Show notification
+showNotification('✅ Pesanan berhasil! Voucher sedang diproses...', 'success');
+} catch (error) {
+// Hide loading
+document.getElementById('loading').classList.add('hidden');
+// Show error message
+document.getElementById('errorMessage').classList.remove('hidden');
+document.getElementById('errorText').textContent = '❌ Terjadi kesalahan saat memproses pesanan. Silakan coba lagi.';
+console.error('Error:', error);
+// Show notification
+showNotification('❌ Terjadi kesalahan. Silakan coba lagi.', 'error');
+} finally {
+document.getElementById('submitBtn').disabled = false;
+document.getElementById('buttonText').innerHTML = '<i class="fas fa-shopping-cart mr-2"></i>Pesan Voucher Sekarang - INSTAN!';
+}
+});
+// Generate voucher preview
+function generateVoucherPreview(formData) {
+const voucherCode = 'WIFI-' + Math.random().toString(36).substr(2, 4).toUpperCase() + '-' + Math.random().toString(36).substr(2, 4).toUpperCase();
+const now = new Date();
+const hours = formData.package === 'basic' ? 1 : formData.package === 'standard' ? 3 : 6;
+const expiry = new Date(now.getTime() + hours * 60 * 60 * 1000);
+document.getElementById('voucherCode').textContent = voucherCode;
+document.getElementById('voucherPackage').textContent = formData.package.toUpperCase();
+document.getElementById('voucherDuration').textContent = hours + ' Jam';
+document.getElementById('voucherSpeed').textContent = formData.package === 'basic' ? '20 Mbps' : formData.package === 'standard' ? '50 Mbps' : '100+ Mbps';
+document.getElementById('voucherExpiry').textContent = expiry.toLocaleString('id-ID', {
+year: 'numeric',
+month: 'long',
+day: 'numeric',
+hour: '2-digit',
+minute: '2-digit'
+});
+// Show modal with animation
+const modal = document.getElementById('voucherModal');
+modal.classList.remove('hidden');
+setTimeout(() => {
+modal.querySelector('.animate-scale-in').classList.add('scale-100');
+}, 100);
+}
+// Close voucher modal
+function closeVoucherModal() {
+const modal = document.getElementById('voucherModal');
+modal.querySelector('.animate-scale-in').classList.remove('scale-100');
+setTimeout(() => {
+modal.classList.add('hidden');
+}, 300);
+}
+// Copy voucher code
+function copyVoucher() {
+const voucherCode = document.getElementById('voucherCode').textContent;
+navigator.clipboard.writeText(voucherCode).then(() => {
+showNotification('📋 Kode voucher berhasil disalin!', 'success');
+// Add visual feedback
+const codeElement = document.getElementById('voucherCode');
+codeElement.classList.add('animate-wobble');
+setTimeout(() => {
+codeElement.classList.remove('animate-wobble');
+}, 1000);
+});
+}
+// Create confetti effect
+function createConfetti() {
+const colors = ['#FF6B6B', '#4ECDC4', '#45B7D1', '#96CEB4', '#FECA57', '#FF9FF3', '#FF6B6B', '#4ECDC4'];
+const confettiCount = 150;
+for (let i = 0; i < confettiCount; i++) {
+const confetti = document.createElement('div');
+confetti.className = 'confetti';
+confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+confetti.style.left = Math.random() * 100 + '%';
+confetti.style.top = '-20px';
+confetti.style.transform = `rotate(${Math.random() * 360}deg)`;
+confetti.style.width = `${Math.random() * 10 + 5}px`;
+confetti.style.height = `${Math.random() * 15 + 10}px`;
+confetti.style.opacity = `${Math.random() * 0.8 + 0.2}`;
+confetti.style.animation = `confetti-fall ${Math.random() * 3 + 2}s ease-in-out forwards`;
+confetti.style.animationDelay = `${Math.random() * 2}s`;
+document.body.appendChild(confetti);
+// Remove after animation
+setTimeout(() => {
+confetti.remove();
+}, 5000);
+}
+}
+// Show notification
+function showNotification(message, type = 'info') {
+const notification = document.createElement('div');
+notification.className = `fixed top-4 right-4 px-6 py-4 rounded-xl font-bold shadow-2xl z-50 animate-fade-in-up animate-fade-out flex items-center space-x-3 ${
+type === 'success' ? 'bg-gradient-to-r from-green-500 to-emerald-500 text-white' :
+type === 'error' ? 'bg-gradient-to-r from-red-500 to-rose-500 text-white' :
+'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
+}`;
+notification.innerHTML = `
+${type === 'success' ? '<i class="fas fa-check-circle text-2xl"></i>' :
+type === 'error' ? '<i class="fas fa-exclamation-triangle text-2xl"></i>' :
+'<i class="fas fa-info-circle text-2xl"></i>'}
+<span>${message}</span>
+`;
+document.body.appendChild(notification);
+setTimeout(() => {
+notification.classList.add('animate-fade-out');
+setTimeout(() => {
+notification.remove();
+}, 500);
+}, 3000);
+}
+// Auto-hide messages after 5 seconds
+setInterval(() => {
+document.getElementById('successMessage').classList.add('hidden');
+document.getElementById('errorMessage').classList.add('hidden');
+}, 5000);
+// Initialize on page load
+document.addEventListener('DOMContentLoaded', () => {
+createStars();
+setupMorphBg();
+// Animate counters when they come into view
+const observer = new IntersectionObserver((entries) => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+animateCounters();
+}
+});
+}, { threshold: 0.5 });
+const statsSection = document.querySelector('[class*="py-12"]');
+if (statsSection) {
+observer.observe(statsSection);
+}
+});
+// Add CSS animations
+const style = document.createElement('style');
+style.textContent = `
+@keyframes scale-in {
+0% { transform: scale(0.8); opacity: 0; }
+100% { transform: scale(1); opacity: 1; }
+}
+.animate-scale-in {
+animation: scale-in 0.3s ease-out forwards;
+transform: scale(0.8);
+opacity: 0;
+}
+.scale-100 {
+transform: scale(1);
+opacity: 1;
+}
+@keyframes fade-in-up {
+0% { opacity: 0; transform: translateY(20px); }
+100% { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+animation: fade-in-up 0.5s ease-out forwards;
+}
+@keyframes fade-out {
+0% { opacity: 1; transform: translateY(0); }
+100% { opacity: 0; transform: translateY(-20px); }
+}
+.animate-fade-out {
+animation: fade-out 0.5s ease-out forwards;
+}
+`;
+document.head.appendChild(style);
+
+</script>
+</body>
+</html>
